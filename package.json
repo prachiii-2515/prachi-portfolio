@@ -1,0 +1,12 @@
+{
+  "name": "prachi-portfolio",
+  "version": "1.0.0",
+  "description": "Prachi's Portfolio Dev Environment",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

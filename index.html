@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prachi's Portfolio - MCA Student & Aspiring Software Engineer. Specializing in Java, Python, Django, SpringBoot, and Full-Stack Web Development.">
+    <title>Prachi | Aspiring Software Engineer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Background glow elements -->
+    <div class="glow-bg glow-1"></div>
+    <div class="glow-bg glow-2"></div>
+
+    <!-- Header / Navigation -->
+    <header class="navbar" id="main-header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Prachi<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-links" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Switch -->
+                <button class="theme-toggle" id="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                
+                <!-- Resume Download CTA -->
+                <a href="C:\Users\kanoj\Downloads\resume_final.pdf" download class="btn btn-sm btn-outline btn-resume">
+                    <i class="fa-solid fa-file-arrow-down"></i> Resume
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge hero-badge">Open to Opportunities</div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-gradient">Prachi</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am an <span id="typewriter">Aspiring Software Engineer</span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        MCA student at Panjab University with hands-on experience in Java, Python, JavaScript, and full-stack web development. I love building scalable, user-centric software solutions that bridge elegant frontend design with robust backend logic.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                        <a href="#projects" class="btn btn-secondary">View My Work</a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="card code-card-wrapper">
+                        <div class="code-card-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="file-name">developer.json</span>
+                        </div>
+                        <pre class="code-card-body"><code>{
+  <span class="key">"name"</span>: <span class="val">"Prachi"</span>,
+  <span class="key">"role"</span>: <span class="val">"Software Engineer"</span>,
+  <span class="key">"education"</span>: <span class="val">"MCA (Panjab University)"</span>,
+  <span class="key">"skills"</span>: [
+    <span class="val">"Java"</span>, <span class="val">"Python"</span>, <span class="val">"JS"</span>, <span class="val">"SQL"</span>,
+    <span class="val">"SpringBoot"</span>, <span class="val">"Django"</span>
+  ],
+  <span class="key">"philosophy"</span>: <span class="val">"Write clean, scalable code"</span>
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section reveal">
+            <div class="container">
+                <h2 class="section-title text-center">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-info">
+                        <p class="about-text">
+                            I am a Masters of Computer Applications (MCA) student at Panjab University, graduating in May 2027. My journey in technology is driven by a deep curiosity about how systems work and a passion for creating impactful software.
+                        </p>
+                        <p class="about-text">
+                            I have built multiple backend and full-stack web applications, including a real-time multithreaded Chat Server in Java, database-driven web platforms using Django, and e-commerce projects using JSP/Servlets. I enjoy structural problem solving, algorithm design, and setting up clean database schemas.
+                        </p>
+                        <div class="about-socials">
+                            <a href="https://github.com" target="_blank" class="social-link" aria-label="GitHub">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://linkedin.com/in/prachi-gupta-019aa3380" target="_blank" class="social-link" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin"></i> LinkedIn
+                            </a>
+                            <a href="mailto:prachiguptafzr@gmail.com" class="social-link" aria-label="Email">
+                                <i class="fa-solid fa-envelope"></i> Email
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <h3>Education</h3>
+                            <p>MCA Student</p>
+                            <span class="stat-detail">Panjab University</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                            <h3>Projects Built</h3>
+                            <p>4+ Systems</p>
+                            <span class="stat-detail">Full-Stack & Networking</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-code"></i></div>
+                            <h3>Core Stack</h3>
+                            <p>Java & Python</p>
+                            <span class="stat-detail">Spring, Django, JS, SQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section reveal">
+            <div class="container">
+                <h2 class="section-title text-center">My Skills</h2>
+                <p class="section-subtitle text-center">A comprehensive list of technologies, frameworks, and tools I have worked with</p>
+                
+                <div class="skills-container">
+                    <!-- Languages -->
+                    <div class="skill-category-card">
+                        <h3 class="category-title"><i class="fa-solid fa-terminal text-gradient-alt"></i> Languages</h3>
+                        <div class="skills-badges">
+                            <span class="skill-badge"><i class="fa-brands fa-java text-orange"></i> Java</span>
+                            <span class="skill-badge"><i class="fa-brands fa-python text-blue"></i> Python</span>
+                            <span class="skill-badge"><i class="fa-brands fa-js text-yellow"></i> JavaScript</span>
+                            <span class="skill-badge"><code class="text-cyan">C/C++</code> C/C++</span>
+                            <span class="skill-badge"><i class="fa-brands fa-php text-indigo"></i> PHP</span>
+                        </div>
+                    </div>
+
+                    <!-- Frameworks & Libs -->
+                    <div class="skill-category-card">
+                        <h3 class="category-title"><i class="fa-solid fa-cubes text-gradient-alt"></i> Frameworks & Frameworks</h3>
+                        <div class="skills-badges">
+                            <span class="skill-badge">Spring Boot</span>
+                            <span class="skill-badge">Java Spring</span>
+                            <span class="skill-badge">Hibernate</span>
+                            <span class="skill-badge">Django</span>
+                            <span class="skill-badge">Flask</span>
+                            <span class="skill-badge">Node.js</span>
+                            <span class="skill-badge">Express.js</span>
+                            <span class="skill-badge">JSP & Servlets</span>
+                            <span class="skill-badge">Socket.IO</span>
+                            <span class="skill-badge">Bootstrap</span>
+                        </div>
+                    </div>
+
+                    <!-- Databases & Server -->
+                    <div class="skill-category-card">
+                        <h3 class="category-title"><i class="fa-solid fa-database text-gradient-alt"></i> Databases & Server</h3>
+                        <div class="skills-badges">
+                            <span class="skill-badge">Microsoft SQL Server</span>
+                            <span class="skill-badge">MySQL</span>
+                            <span class="skill-badge">SQLite</span>
+                            <span class="skill-badge">REST APIs</span>
+                            <span class="skill-badge">Socket Programming</span>
+                            <span class="skill-badge">Multithreading</span>
+                        </div>
+                    </div>
+
+                    <!-- Core Fundamentals -->
+                    <div class="skill-category-card">
+                        <h3 class="category-title"><i class="fa-solid fa-gears text-gradient-alt"></i> Concepts & Web</h3>
+                        <div class="skills-badges">
+                            <span class="skill-badge">Data Structures</span>
+                            <span class="skill-badge">OOP (Object-Oriented)</span>
+                            <span class="skill-badge">HTML5</span>
+                            <span class="skill-badge">CSS3</span>
+                            <span class="skill-badge">Concurrent Programming</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section reveal">
+            <div class="container">
+                <h2 class="section-title text-center">Featured Projects</h2>
+                
+                <!-- Filter Buttons -->
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="java">Java & Web</button>
+                    <button class="filter-btn" data-filter="python">Python / Django</button>
+                    <button class="filter-btn" data-filter="php">PHP / MySQL</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1: Chat Server -->
+                    <div class="project-card" data-category="java">
+                        <div class="project-banner">
+                            <i class="fa-solid fa-comments project-icon-bg"></i>
+                            <span class="project-badge">Java</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Chat Server</h3>
+                            <p class="project-tech">Java | Socket Programming | Multithreading</p>
+                            <p class="project-desc">
+                                A robust, real-time chat application using Java Socket Programming. Implemented multithreading to manage concurrent user connections, allowing multiple clients to communicate over a single network seamlessly.
+                            </p>
+                            <ul class="project-points">
+                                <li>Implemented client-server architecture for high concurrency.</li>
+                                <li>Engineered multithreaded handlers to isolate connection loads.</li>
+                                <li>Demonstrated socket communication and network packet handling.</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com" class="project-link" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+                                <a href="#" class="project-link demo-trigger"><i class="fa-solid fa-circle-play"></i> Concept</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Job Portal -->
+                    <div class="project-card" data-category="python">
+                        <div class="project-banner">
+                            <i class="fa-solid fa-briefcase project-icon-bg"></i>
+                            <span class="project-badge">Python</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Job Portal</h3>
+                            <p class="project-tech">Django | REST APIs | SQLite</p>
+                            <p class="project-desc">
+                                A comprehensive Job Portal web application. Featuring custom user authentication roles (Recruiter & Applicant), job searches, listings, dynamic resume attachment, and responsive application tracking dashboard.
+                            </p>
+                            <ul class="project-points">
+                                <li>Built fully relational SQLite database models for recruiter and job logic.</li>
+                                <li>Engineered clean Django REST endpoints for searching & listing jobs.</li>
+                                <li>Designed interactive candidate application tracking workflows.</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com" class="project-link" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+                                <a href="#" class="project-link demo-trigger"><i class="fa-solid fa-circle-play"></i> Concept</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Online Shopping System -->
+                    <div class="project-card" data-category="java">
+                        <div class="project-banner">
+                            <i class="fa-solid fa-cart-shopping project-icon-bg"></i>
+                            <span class="project-badge">Java EE</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Online Shopping System</h3>
+                            <p class="project-tech">JSP | Servlets | SQL Server</p>
+                            <p class="project-desc">
+                                A feature-rich e-commerce store with security controls, product browsing, dynamic filtering, active shopping cart, and transaction management, backed by Microsoft SQL Server.
+                            </p>
+                            <ul class="project-points">
+                                <li>Developed server-side logic handling product transactions via Java Servlets.</li>
+                                <li>Designed normalized SQL Server schema with indexing for fast product queries.</li>
+                                <li>Created custom dynamic views using Java Server Pages (JSP).</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com" class="project-link" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+                                <a href="#" class="project-link demo-trigger"><i class="fa-solid fa-circle-play"></i> Concept</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Social Networking Website -->
+                    <div class="project-card" data-category="php">
+                        <div class="project-banner">
+                            <i class="fa-solid fa-users project-icon-bg"></i>
+                            <span class="project-badge">PHP</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Social Networking Website</h3>
+                            <p class="project-tech">PHP | MySQL | Authentication</p>
+                            <p class="project-desc">
+                                A dynamic community hub implementing standard social networking features: user profile management, post creation/sharing, custom group creation, comments, and dynamic friend requests.
+                            </p>
+                            <ul class="project-points">
+                                <li>Structured PHP routing controllers and secured endpoints against SQL injections.</li>
+                                <li>Designed MySQL schema tracking user relationships and active postings.</li>
+                                <li>Integrated AJAX-based dynamic notifications for user engagement.</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com" class="project-link" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
+                                <a href="#" class="project-link demo-trigger"><i class="fa-solid fa-circle-play"></i> Concept</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education-section reveal">
+            <div class="container">
+                <h2 class="section-title text-center">Education</h2>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Sep 2025 - May 2027</span>
+                            <h3>Masters of Computer Applications (MCA)</h3>
+                            <h4 class="text-gradient">Panjab University</h4>
+                            <p class="timeline-details">
+                                Focus on Advanced Database Management Systems, Data Structures & Algorithms, Object-Oriented Analysis & Design, and Advanced Web Engineering. Building core software architecture competencies.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section reveal">
+            <div class="container">
+                <h2 class="section-title text-center">Let's Connect</h2>
+                <p class="section-subtitle text-center">Have a role in mind or want to collaborate? Drop me a message!</p>
+                
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <h3>Contact Information</h3>
+                        <p class="contact-lead-text">Feel free to reach out via email or phone. I'm active and will get back to you promptly.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon-wrapper"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <span class="contact-label">Phone</span>
+                                    <a href="tel:+917888932285" class="contact-value">+91 78889 32285</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon-wrapper"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:prachiguptafzr@gmail.com" class="contact-value">prachiguptafzr@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon-wrapper"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Punjab, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form id="portfolio-contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" required placeholder="Job Opportunity">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" required placeholder="Hi Prachi, I'd love to chat about..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        </form>
+                        <div id="form-feedback" class="form-feedback-message hidden">
+                            <i class="fa-solid fa-circle-check"></i> Thanks for reaching out! I'll get back to you shortly.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for Project Concept View -->
+    <div class="modal" id="concept-modal" aria-hidden="true">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3 id="modal-title">Project Concept</h3>
+                <button class="modal-close" id="modal-close-btn" aria-label="Close Modal">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-content">
+                <!-- Dynamic Content Loaded by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Prachi. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="https://linkedin.com/in/prachi-gupta-019aa3380" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
